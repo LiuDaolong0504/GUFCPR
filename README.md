@@ -4,6 +4,10 @@ Generate-and-fuse cross-platform regression framework for NIR spectral transfer 
 
 ![Graphic abstract](assets/graphic_for_manuscript.svg)
 
+> Data will be made available on request.
+>
+> For discussion and data requests, please contact the author at `liudaolong0504@qq.com`.
+
 ## Overview
 
 GUFCPR consists of three main stages:
@@ -76,9 +80,6 @@ For fusion regression and fusion benchmarks, provide generated spectra explicitl
 - `--generated-train path/to/generated_bruker_A-C.csv`
 - `--generated-test path/to/generated_bruker_D.csv`
 
-Data will be made available on request.
-
-For discussion and data requests, please contact the author at `liudaolong0504@qq.com`.
 
 ## Quick Start
 
