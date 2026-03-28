@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gufcpr"
+version = "0.1.0"
+description = "Generate-and-fuse cross-platform regression framework for NIR spectral transfer and quantitative prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+  "umap-learn",
+  "joblib",
+  "openpyxl",
+  "torch",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
